@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Dulce Copla — Pastelería artesanal libre de gluten en Mendoza. Tortas, mesas dulces y catering para tu evento.">
+  <title>Dulce Copla | Pastelería Libre de Gluten</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header" id="inicio">
+    <nav class="navbar" aria-label="Principal">
+      <a class="logo" href="#inicio">
+        <span class="logo__name">Dulce Copla</span>
+        <span class="logo__badge">Libre de gluten</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#productos">Productos</a></li>
+        <li><a href="#nosotros">Nosotros</a></li>
+        <li><a href="#servicios">Servicios</a></li>
+        <li><a href="#galeria">Galería</a></li>
+        <li><a href="#testimonios">Testimonios</a></li>
+        <li><a href="#contacto" class="nav-cta">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero__bg" role="img" aria-label="Tortas y pastelería artesanal"></div>
+      <div class="hero__overlay"></div>
+      <div class="hero__content hero__content--animate">
+        <p class="hero__ribbon">100% libre de gluten</p>
+        <h1 id="hero-title" class="hero__title">Dulce Copla</h1>
+        <p class="hero__subtitle">Pastelería artesanal hecha con amor</p>
+        <a href="#productos" class="btn btn--primary">Ver productos</a>
+      </div>
+    </section>
+
+    <section class="section section--products" id="productos">
+      <div class="container">
+        <header class="section__head reveal">
+          <span class="section__eyebrow">Nuestro catálogo</span>
+          <h2 class="section__title">Productos</h2>
+          <p class="section__lead">Delicias elaboradas con ingredientes seleccionados, sin gluten y con el cuidado de lo hecho a mano.</p>
+        </header>
+        <div class="product-grid">
+          <article class="product-card reveal">
+            <div class="product-card__img-wrap">
+              <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Torta personalizada decorada" width="400" height="280" loading="lazy">
+            </div>
+            <div class="product-card__body">
+              <h3 class="product-card__title">Tortas personalizadas</h3>
+              <p class="product-card__desc">Diseño a medida para cumpleaños, bodas y celebraciones. Sabores y decoración según tu idea.</p>
+              <p class="product-card__price">Desde $45.000</p>
+            </div>
+          </article>
+          <article class="product-card reveal">
+            <div class="product-card__img-wrap">
+              <img src="https://images.unsplash.com/photo-1607958996333-41aef7caef13?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Muffins recién horneados" width="400" height="280" loading="lazy">
+            </div>
+            <div class="product-card__body">
+              <h3 class="product-card__title">Muffins</h3>
+              <p class="product-card__desc">Esponjosos y aromáticos: chocolate, vainilla, frutos rojos y combinaciones de temporada.</p>
+              <p class="product-card__price">$800 c/u</p>
+            </div>
+          </article>
+          <article class="product-card reveal">
+            <div class="product-card__img-wrap">
+              <img src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Galletas y cookies artesanales" width="400" height="280" loading="lazy">
+            </div>
+            <div class="product-card__body">
+              <h3 class="product-card__title">Cookies</h3>
+              <p class="product-card__desc">Crujientes por fuera, tiernas por dentro. Chips de chocolate, limón y más.</p>
+              <p class="product-card__price">$650 c/u</p>
+            </div>
+          </article>
+          <article class="product-card reveal">
+            <div class="product-card__img-wrap">
+              <img src="https://images.unsplash.com/photo-1563729784474-d77dbb933a9e?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Pastelitos de crema" width="400" height="280" loading="lazy">
+            </div>
+            <div class="product-card__body">
+              <h3 class="product-card__title">Pastelitos</h3>
+              <p class="product-card__desc">Rellenos suaves y masas delicadas, ideales para meriendas y regalos.</p>
+              <p class="product-card__price">$900 c/u</p>
+            </div>
+          </article>
+          <article class="product-card reveal">
+            <div class="product-card__img-wrap">
+              <img src="https://images.unsplash.com/photo-1621303837174-89787a7d4729?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Porción individual de torta" width="400" height="280" loading="lazy">
+            </div>
+            <div class="product-card__body">
+              <h3 class="product-card__title">Tortas individuales</h3>
+              <p class="product-card__desc">Porciones perfectas para disfrutar solo o compartir sin compromiso.</p>
+              <p class="product-card__price">$2.200 c/u</p>
+            </div>
+          </article>
+          <article class="product-card reveal">
+            <div class="product-card__img-wrap">
+              <img src="https://images.unsplash.com/photo-1558961363-fa8fdf82db35?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Alfajores artesanales" width="400" height="280" loading="lazy">
+            </div>
+            <div class="product-card__body">
+              <h3 class="product-card__title">Alfajores</h3>
+              <p class="product-card__desc">Rellenos de dulce de leche, chocolate o frutas. Clásicos de la casa.</p>
+              <p class="product-card__price">$750 c/u</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--about" id="nosotros">
+      <div class="container about">
+        <div class="about__visual reveal">
+          <img src="https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?ixlib=rb-4.0.3&auto=format&fit=crop&w=900&q=80" alt="Detalle de torta artesanal" width="560" height="640" loading="lazy">
+          <div class="about__badge">Sin gluten · Con pasión</div>
+        </div>
+        <div class="about__text reveal">
+          <span class="section__eyebrow">Sobre nosotros</span>
+          <h2 class="section__title">Dulce Copla LIBRE DE GLUTEN</h2>
+          <p>Somos una pastelería artesanal dedicada a crear momentos dulces sin renunciar al sabor ni a la seguridad alimentaria. Cada producto se elabora con dedicación, respetando procesos cuidadosos para evitar la contaminación cruzada y ofrecerte <strong>opciones 100% libres de gluten</strong>.</p>
+          <p>Personalizamos tortas y mesas dulces para <strong>cumpleaños, eventos corporativos y ocasiones especiales</strong>. Trabajamos contigo para que el resultado sea tan único como la celebración que querés honrar.</p>
+          <ul class="about__list">
+            <li>Ingredientes de primera calidad</li>
+            <li>Elaboración artesanal y por pedido</li>
+            <li>Asesoramiento para intolerancias y preferencias</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--services" id="servicios">
+      <div class="container">
+        <header class="section__head reveal">
+          <span class="section__eyebrow">Lo que ofrecemos</span>
+          <h2 class="section__title">Qué hacemos</h2>
+          <p class="section__lead">Servicios pensados para que tu evento luzca y sepa increíble, siempre libre de gluten.</p>
+        </header>
+        <div class="service-grid">
+          <article class="service-card reveal">
+            <div class="service-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M24 6c-6 0-11 4-11 10v4h22v-4C35 10 30 6 24 6z" stroke="currentColor" stroke-width="2"/><path d="M10 24h28v6H10v-6z" stroke="currentColor" stroke-width="2"/><path d="M14 34h20v8H14v-8z" stroke="currentColor" stroke-width="2"/></svg>
+            </div>
+            <h3 class="service-card__title">Tortas para cumpleaños</h3>
+            <p class="service-card__desc">Diseños temáticos, rellenos a elección y decoración que enamora a chicos y grandes.</p>
+          </article>
+          <article class="service-card reveal">
+            <div class="service-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="8" y="14" width="32" height="24" rx="2" stroke="currentColor" stroke-width="2"/><path d="M8 22h32M16 14v-4M32 14v-4" stroke="currentColor" stroke-width="2"/></svg>
+            </div>
+            <h3 class="service-card__title">Mesas dulces</h3>
+            <p class="service-card__desc">Armonía de colores, variedad de bocados y presentación lista para fotos y recuerdos.</p>
+          </article>
+          <article class="service-card reveal">
+            <div class="service-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M8 40h32M12 40V20l8-8 8 8v20" stroke="currentColor" stroke-width="2"/><path d="M20 28h8v12h-8V28z" stroke="currentColor" stroke-width="2"/></svg>
+            </div>
+            <h3 class="service-card__title">Catering dulce</h3>
+            <p class="service-card__desc">Entregas para empresas, brunch y eventos: puntualidad y calidad en cada bocado.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--gallery" id="galeria">
+      <div class="container">
+        <header class="section__head reveal">
+          <span class="section__eyebrow">Inspiración</span>
+          <h2 class="section__title">Galería</h2>
+          <p class="section__lead">Un vistazo a texturas, colores y detalles que definimos en cada pedido.</p>
+        </header>
+        <div class="gallery-grid">
+          <figure class="gallery-item gallery-item--tall reveal"><img src="https://images.unsplash.com/photo-1535254973040-607ace4747a3?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Capas de torta con frutos rojos" width="600" height="800" loading="lazy"></figure>
+          <figure class="gallery-item reveal"><img src="https://images.unsplash.com/photo-1558636508-e0db3814bd1d?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Cupcakes decorados" width="600" height="400" loading="lazy"></figure>
+          <figure class="gallery-item reveal"><img src="https://images.unsplash.com/photo-1486427944299-d1955d23e34d?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Postres en bandeja" width="600" height="400" loading="lazy"></figure>
+          <figure class="gallery-item reveal"><img src="https://images.unsplash.com/photo-1519869325937-281ff18d84e7?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Pastelería fina" width="600" height="400" loading="lazy"></figure>
+          <figure class="gallery-item gallery-item--wide reveal"><img src="https://images.unsplash.com/photo-1557925923-cd464c1a71e5?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" alt="Mesa con variedad de dulces" width="1200" height="500" loading="lazy"></figure>
+          <figure class="gallery-item reveal"><img src="https://images.unsplash.com/photo-1586985289688-ca3cf47d3d5c?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Brownie y chocolate" width="600" height="400" loading="lazy"></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--testimonials" id="testimonios">
+      <div class="container">
+        <header class="section__head reveal">
+          <span class="section__eyebrow">Clientes</span>
+          <h2 class="section__title">Testimonios</h2>
+          <p class="section__lead">Lo que dicen quienes ya probaron Dulce Copla.</p>
+        </header>
+        <div class="testimonial-grid">
+          <blockquote class="testimonial reveal">
+            <div class="testimonial__stars" aria-label="5 de 5 estrellas">★★★★★</div>
+            <p class="testimonial__text">“La torta de cumple de mi hija quedó divina y nadie notó que era sin gluten. Volveremos seguro.”</p>
+            <footer class="testimonial__author">— Lucía M.</footer>
+          </blockquote>
+          <blockquote class="testimonial reveal">
+            <div class="testimonial__stars" aria-label="5 de 5 estrellas">★★★★★</div>
+            <p class="testimonial__text">“Mesa dulce impecable para el casamiento. Presentación de revista y sabores equilibrados.”</p>
+            <footer class="testimonial__author">— Martín y Sofía</footer>
+          </blockquote>
+          <blockquote class="testimonial reveal">
+            <div class="testimonial__stars" aria-label="5 de 5 estrellas">★★★★★</div>
+            <p class="testimonial__text">“Pedimos catering para la oficina. Puntualidad 10/10 y los alfajores espectaculares.”</p>
+            <footer class="testimonial__author">— Andrea P.</footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--contact" id="contacto">
+      <div class="container contact">
+        <div class="contact__info reveal">
+          <span class="section__eyebrow">Escribinos</span>
+          <h2 class="section__title">Contacto</h2>
+          <p class="section__lead">Contanos tu fecha, cantidad de invitados y cualquier idea dulce. Te respondemos a la brevedad.</p>
+          <ul class="contact__channels">
+            <li>
+              <a class="contact-link" href="https://wa.me/5492616559263" target="_blank" rel="noopener noreferrer">
+                <span class="contact-link__label">WhatsApp</span>
+                <span class="contact-link__value">261 655-9263</span>
+              </a>
+            </li>
+            <li>
+              <a class="contact-link" href="https://instagram.com/dulcecoplalibredeglutenmdz" target="_blank" rel="noopener noreferrer">
+                <span class="contact-link__label">Instagram</span>
+                <span class="contact-link__value">@dulcecoplalibredeglutenmdz</span>
+              </a>
+            </li>
+            <li>
+              <span class="contact-link contact-link--static">
+                <span class="contact-link__label">Dirección</span>
+                <span class="contact-link__value">San Martín 4320</span>
+              </span>
+            </li>
+          </ul>
+        </div>
+        <form class="contact-form reveal" id="contact-form" novalidate>
+          <div class="form-row">
+            <label for="nombre">Nombre</label>
+            <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required autocomplete="name">
+          </div>
+          <div class="form-row">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="correo@ejemplo.com" required autocomplete="email">
+          </div>
+          <div class="form-row">
+            <label for="mensaje">Mensaje</label>
+            <textarea id="mensaje" name="mensaje" rows="5" placeholder="Contanos qué necesitás..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn--primary btn--full">Enviar</button>
+          <p class="form-feedback" id="form-feedback" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="footer-brand__name">Dulce Copla</span>
+        <span class="footer-brand__tag">Libre de gluten · Mendoza</span>
+      </div>
+      <div class="footer-social">
+        <a href="https://wa.me/5492616559263" class="social-btn" aria-label="WhatsApp" target="_blank" rel="noopener noreferrer">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.435 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        </a>
+        <a href="https://instagram.com/dulcecoplalibredeglutenmdz" class="social-btn" aria-label="Instagram" target="_blank" rel="noopener noreferrer">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+        </a>
+      </div>
+      <p class="footer-copy">&copy; <span id="year"></span> Dulce Copla. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
